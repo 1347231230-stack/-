@@ -1,0 +1,47 @@
+# 依赖目录
+node_modules/
+
+# 构建产物与测试覆盖率
+dist/
+dist-ssr/
+build/
+coverage/
+
+# 工具缓存与临时文件
+.vite/
+.cache/
+.npm-cache/
+.eslintcache
+*.tsbuildinfo
+*.tmp
+*.temp
+
+# 日志文件
+logs/
+*.log
+
+# 本地环境配置与密钥，保留可共享的配置示例
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+
+# 编辑器与系统生成文件
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 本地站点托管元数据
+.openai/
+
+# 当前站点导出的压缩包与预览图
+/sanye-vue3-site.tar.gz
+/sanye-vue3-preview.jpg
